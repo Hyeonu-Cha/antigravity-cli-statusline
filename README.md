@@ -2,6 +2,8 @@
 
 A highly polished, premium terminal status line for the Antigravity CLI (`agy`) that provides deep real-time visibility into the model, git repository status, execution state, security permissions, and resource constraints.
 
+![Antigravity CLI status line preview](assets/statusline-preview.png)
+
 ## Features
 
 This status line is organized into a clean, information-dense two-row layout:
